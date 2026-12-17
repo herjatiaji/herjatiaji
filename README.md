@@ -1,16 +1,106 @@
-<h1 align="center">Hi 👋, I'm Herjati Aji</h1>
-<h3 align="center">Aspiring Software Engineer with a passion for crafting innovative solutions. Currently graduated in Software Engineering, my academic journey has fueled my curiosity and love for technology. Proficient in various realms, I specialize in Android development, game development, and fullstack web development.</h3>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=herjatiaji" alt="herjatiaji" /></a> </p>
+# Hi, I'm Herjati Aji
 
-- 📫 How to reach me **herjatiaji44@gmail.com**
+<a href="https://github.com/herjatiaji">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=Software+%26+AI+Engineer;3D+WebGL%2C+Computer+Vision+%26+Applied+AI;Fullstack+Web+%C2%B7+Android+%C2%B7+Game+%26+Systems+Dev;Building+Local%2C+Token-Efficient+Creative+Tools" alt="Herjati Aji — Software & AI Engineer" />
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/herjati aji" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="herjati aji" height="30" width="40" /></a>
+<p>
+  <a href="mailto:herjatiaji44@gmail.com">
+    <img src="https://img.shields.io/badge/Email-herjatiaji44%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/herjati-aji-b873331b2">
+    <img src="https://img.shields.io/badge/LinkedIn-Herjati_Aji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/herjatiaji/tigadimensi">
+    <img src="https://img.shields.io/badge/Flagship-Tigadimensi_3D_Studio-F59E0B?style=for-the-badge&logo=threedotjs&logoColor=black" alt="Tigadimensi" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=herjatiaji&show_icons=true&locale=en&layout=compact" alt="herjatiaji" /></p>
+---
+
+## About Me
+
+I'm a **Software Engineering** graduate and **Software & AI Engineer** who loves turning complex ideas into fast, visual, local-first software. My work sits at the intersection of **Applied AI, Interactive 3D Graphics, Computer Vision, Fullstack Web, and Native Android/Game Development**.
+
+- **Creative 3D & Media Systems:** Building deterministic **Three.js / WebGL** engines, custom GLSL shaders, procedural audio synthesizers, and token-efficient AI director pipelines that run smoothly on standard laptop GPUs.
+- **Applied AI & Computer Vision:** Designing object detection and multi-object tracking pipelines (YOLO, ByteTrack/BoT-SORT), spiking neural network simulations, and production ML inference APIs.
+- **Fullstack, Mobile & Systems:** Shipping web apps with **React, TypeScript, Node.js, FastAPI**, native mobile apps with **Kotlin/Android**, interactive experiences with **Unity/Blender**, and exploring systems engineering with **Rust & Go**.
+
+---
+
+## Flagship Project Spotlight — [Tigadimensi](https://github.com/herjatiaji/tigadimensi)
+
+**Tigadimensi** is a **100% local, token-efficient low-poly 3D explainer Shorts studio** powered by **Three.js WebGL**, **Python Edge-TTS**, **Web Audio procedural SFX**, and bundled **FFmpeg** MP4 export.
+
+<div align="center">
+
+| X-Ray Sub-Part Cutaways | 360° Force Streams & Live Gauges | Retro PS1 Shader + HDR Bloom |
+| :---: | :---: | :---: |
+| <a href="https://github.com/herjatiaji/tigadimensi"><img src="https://raw.githubusercontent.com/herjatiaji/tigadimensi/main/docs/demo-xray-cutaway.png" alt="Tigadimensi X-Ray Cutaway" width="280" /></a> | <a href="https://github.com/herjatiaji/tigadimensi"><img src="https://raw.githubusercontent.com/herjatiaji/tigadimensi/main/docs/demo-deep-ocean.png" alt="Tigadimensi Deep Ocean Implosion" width="280" /></a> | <a href="https://github.com/herjatiaji/tigadimensi"><img src="https://raw.githubusercontent.com/herjatiaji/tigadimensi/main/docs/demo-ps1-demon-core.png" alt="Tigadimensi PS1 VHS Mode" width="280" /></a> |
+
+</div>
+
+- **Declarative Scene DSL JSON:** Cuts LLM cost by **~3×–8×** compared to raw 3D codegen (~2,000–3,000 tokens per 30s explainer; ~20–250 tokens per Surgical JSON Patch; 0 tokens offline).
+- **Dual Live Art Styles:** One-click switch between **Blocky Isometric** (micro-beveled diorama + HDR bloom + Tilt-Shift DoF) and **PS1 VHS** (`216×384` nearest-neighbor pixel rendering + smooth bloom + optional VHS OSD).
+- **v2.0 Explainer Visual Vocabulary:** Named `compound` sub-part targeting (`entity.partName`), X-ray `opacity_to`, thermal `heat_shift`, `squash` deformation, 5-mode `flow_stream` (`arc`, `boil`, `jet`, `implode_arrows`, `linear`), live `CRITICAL` telemetry gauges, and `✗ MYTH / ✓ REALITY` stamps.
+- **2-Stage AI Director & Deterministic Export:** Stage 1 (*Science Architect*) → Stage 2 (*3D Cutaway Choreographer*) → Zero-Token QA Gate → GPU-to-FFmpeg 9:16 H.264 MP4 export (~5 MB per 30s Short on a 4 GB VRAM laptop).
+
+---
+
+## Selected Open-Source Projects
+
+| Project | Stack | What It Does |
+| :--- | :--- | :--- |
+| [**`tigadimensi`**](https://github.com/herjatiaji/tigadimensi) | `Three.js` `React` `Node.js` `FFmpeg` | Local low-poly 3D Shorts studio with dual art styles, X-ray cutaways, Edge-TTS word subtitles & 2-stage AI Director |
+| [**`virtual-c-elegans-brain`**](https://github.com/herjatiaji/virtual-c-elegans-brain) | `Python` `FastAPI` `SNN` | Biologically grounded *C. elegans* digital nervous system simulator (*Connectome → SNN → Motor/NMJ → 2D Body Physics*) |
+| [**`hyperos`**](https://github.com/herjatiaji/hyperos) | `JavaScript` `Python` `Vercel` | **HyperPulse** — interactive sentiment analytics dashboard over 730+ real crawled Xiaomi HyperOS reviews ([Live](https://hyperpulse-sentiment.vercel.app)) |
+| [**`worker-model-barketball-analysis`**](https://github.com/herjatiaji/worker-model-barketball-analysis) & [**`yolo_app`**](https://github.com/herjatiaji/yolo_app) | `Python` `C++` `YOLO` | Computer vision object detection & multi-object basketball player tracking pipelines |
+| [**`aquaflow-ai-api`**](https://github.com/herjatiaji/aquaflow-ai-api) & [**`pvc_detection_poc`**](https://github.com/herjatiaji/pvc_detection_poc) | `Python` `ML` `CV` | Applied ML inference API for aquaculture growth prediction & industrial PVC detection PoC |
+| [**`AmbaOS`**](https://github.com/herjatiaji/AmbaOS) · [**`nexa`**](https://github.com/herjatiaji/nexa) · [**`aksarajawaapp`**](https://github.com/herjatiaji/aksarajawaapp) | `Rust` `Go` `Kotlin` | Low-level OS & backend systems exploration alongside native Kotlin Android app development |
+
+---
+
+## Tech Stack & Toolbox
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,java,cs,cpp,rust,go,php" alt="Languages" />
+
+<br/>
+
+**3D Graphics, AI & Computer Vision**
+
+<img src="https://skillicons.dev/icons?i=threejs,blender,unity,pytorch,opencv,fastapi" alt="3D and AI" />
+
+<br/>
+
+**Web, Mobile & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=react,vue,nodejs,express,vite,tailwind,bootstrap,androidstudio,mysql,figma,git,postman" alt="Web Mobile and Tools" />
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herjatiaji&show_icons=true&theme=tokyonight&hide_border=true" alt="Herjati Aji GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herjatiaji&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=herjatiaji&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Open to collaborating on Applied AI, Computer Vision, Interactive 3D Tools, and Fullstack Engineering — reach out anytime at <a href="mailto:herjatiaji44@gmail.com">herjatiaji44@gmail.com</a>.</sub>
+</div>
